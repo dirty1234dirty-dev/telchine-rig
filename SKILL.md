@@ -3,7 +3,7 @@ name: telchine-rig
 description: "把 Blender、Maya、ZBrush 的建模、雕刻、拓撲、UV、烘焙、材質、綁定、蒙皮、動畫、燈光、渲染、匯出與 3D 列印，整理成有交付規格、階段檢查與交接紀錄的製作路線。Use when the user asks for Blender hard-surface modeling, Maya rigging and skinning, ZBrush sculpting, retopology or UV baking, Arnold lighting and rendering, geometry nodes, or 3D print preparation. 觸發詞：Blender、Maya、ZBrush、3d建模、拓撲、UV、材質、渲染、幾何節點、雕刻、綁定、蒙皮、骨骼、燈光、打燈、3d列印、retopology、烘焙、Arnold、硬表面。"
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   language: "zh-TW"
   tags: [blender, maya, zbrush, 3d-production, asset-handoff]
 ---
