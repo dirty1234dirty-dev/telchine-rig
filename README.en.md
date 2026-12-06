@@ -207,3 +207,14 @@ MIT. See [LICENSE](LICENSE). You may use, modify, and redistribute this skill; k
 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=repo&utm_campaign=telchine-rig) builds agent skills, LLM tooling, and cross-platform software. Visit [olithm.com](https://olithm.com/) for products, services, and support.
 
 If this skill saves you time, star the repository or share it with someone who needs it.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：3D 製作督導 Agent Skill · Blender · Maya · ZBrush（點開展開）</summary>
+
+**繁中**：3D 製作督導、DCC Agent Skill、Blender 建模、Maya 綁定、ZBrush 雕刻、拓撲、UV、烘焙、材質、骨骼蒙皮、燈光渲染、幾何節點、3D 列印、硬表面
+
+**English**: blender agent skill · maya rigging skill · zbrush sculpting · retopology · uv baking · texturing · lighting and rendering · geometry nodes · 3d print prep · hard surface · dcc production
+
+</details>

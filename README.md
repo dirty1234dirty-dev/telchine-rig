@@ -196,3 +196,14 @@ Mousai Atelier 是 [OLITHM](https://olithm.com/?utm_source=github&utm_medium=rep
 ## English summary
 
 Telchine Rig is a standalone Agent Skill for 3D production supervision across Blender, Maya, and ZBrush. It routes each stage, from blockout and sculpting to retopology, UV baking, rigging, animation, lighting, export, and 3D printing, to the right tool and method with required inputs, outputs, and expert checks. It enforces delivery specs, stage checklists, versioning before destructive operations, probe-before-script automation, and evidence-based handoff. It runs without other projects in the series and degrades to plans, checklists, and script drafts when DCC access is unavailable.
+
+---
+
+<details>
+<summary>🔎 關鍵詞 / Keywords：3D 製作督導 Agent Skill · Blender · Maya · ZBrush（點開展開）</summary>
+
+**繁中**：3D 製作督導、DCC Agent Skill、Blender 建模、Maya 綁定、ZBrush 雕刻、拓撲、UV、烘焙、材質、骨骼蒙皮、燈光渲染、幾何節點、3D 列印、硬表面
+
+**English**: blender agent skill · maya rigging skill · zbrush sculpting · retopology · uv baking · texturing · lighting and rendering · geometry nodes · 3d print prep · hard surface · dcc production
+
+</details>
