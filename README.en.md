@@ -79,10 +79,10 @@ The skill refuses to start production before the delivery spec is known. It also
 ## Demo
 
 <p align="center">
-  <a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Telchine Rig · DCC Production Supervisor 15-second autoplay demo" width="100%"></a>
+  <a href="assets/demo.mp4"><img src="assets/demo.webp" alt="Telchine Rig · DCC Production Supervisor 15-second autoplay demo" width="100%"></a>
 </p>
 
-<sub>The GIF loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
+<sub>The 960×540, 20 fps WebP loops automatically. Click it to open the MP4 with audio (1280×720).</sub>
 
 ## How auto-trigger works
 
@@ -129,7 +129,7 @@ telchine-rig/
 │   ├── banner.jpg                  # 1600×500 series banner
 │   ├── demo.png                    # 1792×1024 key visual
 │   ├── demo.mp4                    # 15-second, 720p demo (with audio)
-│   └── demo.gif                    # 15-second autoplay GIF (8 fps)
+│   └── demo.webp                    # 15-second autoplay WebP (20 fps)
 ├── references/
 │   ├── dcc-router.md               # Stage matrix, tool choice, inputs and outputs
 │   ├── production-checklists.md    # Topology, UV, baking, deformation, render, print
