@@ -242,6 +242,17 @@ If this skill saves you time, star the repository or share it with someone who n
 
 ---
 
+## Star history
+
+<p align="center">
+  <a href="https://star-history.com/#dirty1234dirty-dev/telchine-rig&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dirty1234dirty-dev/telchine-rig&type=Date&theme=dark">
+      <img src="https://api.star-history.com/svg?repos=dirty1234dirty-dev/telchine-rig&type=Date" alt="Star history of telchine-rig" width="600">
+    </picture>
+  </a>
+</p>
+
 <details>
 <summary>🔎 關鍵詞 / Keywords：3D 製作督導 Agent Skill · Blender · Maya · ZBrush（點開展開）</summary>
 
